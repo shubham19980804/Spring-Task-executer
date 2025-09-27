@@ -1,0 +1,22 @@
+
+>> this is task execution application where you can set task and then execute them with process api all tasks from db
+
+>> create taske db in mysql 
+
+>>AddTask api use post method in postman
+http://localhost:8084/tasks/addTask
+
+{
+  "id": 3,
+  "name": "Task C",
+  "priority": 5,
+  "duedate": "2024-12-25"
+}
+
+>>filter-sort  api use post (will return )
+
+http://localhost:8084/tasks/filter-sort
+
+
+>> Task execution api (whenever You hit this all saved task will start getting execution)
+http://localhost:8084/tasks/process
